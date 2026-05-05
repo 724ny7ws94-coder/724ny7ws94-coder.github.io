@@ -1,0 +1,10 @@
+.DS_Store
+node_modules/
+node_modules
+__pycache__/
+tmp/
+outputs/
+*.pyc
+build_lifting_routine.mjs
+make_level_up_life_cover.py
+make_level_up_life_final.py
